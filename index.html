@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MyVideoPlayer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Source+Sans+3:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="page-bg" class="page-bg" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="/">MyVideoPlayer</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#events">Events</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="site-main" id="main">
+      <section class="hero" aria-labelledby="hero-heading">
+        <h1 id="hero-heading" class="visually-hidden">Featured video</h1>
+        <div class="hero-frame">
+          <div class="hero-stack">
+            <video
+              id="hero-video-a"
+              class="hero-video hero-video-layer is-active"
+              controls
+              playsinline
+              preload="auto"
+              aria-hidden="false"
+            ></video>
+            <video
+              id="hero-video-b"
+              class="hero-video hero-video-layer is-inactive"
+              controls
+              playsinline
+              preload="auto"
+              aria-hidden="true"
+            ></video>
+          </div>
+        </div>
+      </section>
+
+      <section class="thumb-section" aria-label="Video gallery">
+        <div class="thumb-tray" role="list" id="thumb-list"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>My Contact Information – My Social Media Links</p>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
